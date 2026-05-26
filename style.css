@@ -1,58 +1,174 @@
- body{
-            background-color:rgb(5, 156, 98);
-            color:rgb(0, 0, 0);
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            
-            
-        }
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 12px;
+    /* Pastikan Anda memiliki gambar bernama tg.jpg di folder yang sama, atau hapus baris ini jika tidak ada */
+    background-image: url('tg.jpg'); 
+    background-size: cover;
+}
 
-    input{
-        background-color: rgb(255, 255, 255);
-    }
+input, button {
+    padding: 7px;
+}
 
-   
+button {
+    cursor: pointer;
+}
 
-    .btn{
-        text-transform: uppercase;
-        margin:25px 5px;
-        padding:5px 10px;
-        border-radius: 5px;
-        animation-name: gradasi;
-        animation-duration: 4s;
-        animation-iteration-count: infinite;
+.tambah {
+    background-color: #4CAF50; /* Green */
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+}
 
-        
-    }
-    @keyframes gradasi{
-        from {
-            background-color: red;
-        } to {
-            background-color: yellow;
-        }
-    }
+.tambah:hover {
+    background-color: green;
+}
 
-    .btn:hover{
-        cursor:pointer;
-        background-color: aliceblue;
-        color: rgb(0, 0, 0);
-        font-weight: 800;
-    }
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
 
-     .kirim{
-        background-color: rgb(17, 175, 57);
-        color: antiquewhite;
-      
-    }
+th, td {
+    padding: 8px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
 
-    .reset{
-        background-color: rgb(133, 6, 6);
-        color: antiquewhite;
-       
-    }
+tr:hover {
+    background-color:#f5f5f5;
+}
 
-    .klik{
-        background-color: rgb(79, 85, 80);
-        color: antiquewhite;
-        
+input[type=text], input[type=tel], input[type=email] {
+    width: 100%;
+    padding: 12px 20px;
+    box-sizing: border-box;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    background-color: white;
+}
 
-    }
+.submit {
+    background-color: #008CBA;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 12px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.batal {
+    background-color: #e7e7e7;
+    color: black;
+    border: none;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 12px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    padding: 12px 20px;
+    box-sizing: border-box;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    background-color: white;
+    resize: none;
+}
+
+.container {
+    background-color: #FFFFFF;
+    border: 1px solid #000000;
+    padding: 10px;
+    width: 900px;
+    margin: 0 auto;
+}
+
+/* --- BAGIAN NAVIGASI --- */
+.navbar {
+    background-color: #c7252e;
+    overflow: hidden;
+    height: 63px;
+}
+
+.navbar a {
+    float: left;
+    display: block;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.navbar ul {
+    margin: 8px 0 0 0;
+    list-style: none;
+}
+
+.navbar a:hover {
+    background-color: #ddd;
+    color: #000;
+}
+
+.logout {
+    float: right;
+    overflow: hidden;
+}
+
+/* --- BAGIAN SIDEBAR --- */
+.side-nav {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: #111;
+    opacity: 0.9;
+    overflow-x: hidden;
+    padding-top: 60px;
+    transition: 0.5s;
+}
+
+.side-nav a {
+    padding: 10px 10px 10px 30px;
+    text-decoration: none;
+    font-size: 22px;
+    color: #ccc;
+    display: block;
+    transition: 0.3s;
+}
+
+.side-nav a:hover {
+    color: #fff;
+}
+
+.side-nav .btn-close {
+    position: absolute;
+    top: 0;
+    right: 22px;
+    font-size: 36px;
+    margin-left: 50px;
+}
+
+#main {
+    transition: margin-left 0.5s;
+    padding: 20px;
+    overflow: hidden;
+    width: 100%;
+}
